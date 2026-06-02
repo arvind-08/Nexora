@@ -21,6 +21,8 @@ import org.springframework.data.domain.PageRequest;
 import com.nexora.backend.content.dto.request.UploadContentRequest;
 import org.springframework.web.multipart.MultipartFile;
 import com.nexora.backend.common.service.FileStorageService;
+import com.nexora.backend.common.util.FileValidationUtil;
+import com.nexora.backend.common.exception.FileUploadException;
 
 @Service
 @RequiredArgsConstructor
